@@ -1,0 +1,51 @@
+Dormals
+An Open Fictional Biology Universe
+
+Copyright (c) 2026 Avyaan Mishra
+
+SPDX-License-Identifier: CC-BY-4.0-or-later
+
+Licensed under the Creative Commons Attribution 4.0 International License, or (at your option) any later version.
+
+You are free to:
+
+• Share — copy and redistribute the material in any medium or format.
+• Adapt — remix, transform, expand, illustrate, and build upon the material for any purpose, including commercial purposes.
+
+Under the following conditions:
+
+ATTRIBUTION
+
+You must:
+
+• Credit the original creator, Avyaan Mishra.
+• Provide a link to the official Dormals repository whenever reasonably possible.
+• Clearly indicate if modifications were made.
+
+COMMUNITY CONTRIBUTIONS
+
+Community-created species, lore, artwork, research notes, and derivative works are encouraged.
+
+Contributors retain copyright over their own original contributions.
+
+However, community works should acknowledge the original Dormals universe by including attribution similar to:
+
+"Based on Dormals, originally created by Avyaan Mishra."
+
+The original creator does not claim ownership of independently created community species except for the original foundational materials included within this repository.
+
+------------------------------------------------------------
+
+Dormals is intended to be an open fictional biology universe.
+
+Grow it.
+
+Expand it.
+
+Evolve it.
+
+------------------------------------------------------------
+
+Full License:
+
+https://creativecommons.org/licenses/by/4.0/
