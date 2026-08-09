@@ -1,3 +1,20 @@
+<!--
+Copyright (C) 2024 Avyaan Mishra
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+
 # Dormantis coloposus
 
 **Common Name:** Dantil
@@ -27,7 +44,6 @@ The Dantil is considered the reference species for understanding Dormal biology.
 - Short tail.
 
 Average size is approximately that of a common mouse.
-
 ---
 
 # Sexual Dimorphism
@@ -37,10 +53,9 @@ Male Dantils possess noticeably larger heads than females.
 The enlarged skull provides increased structural strength during territorial combat.
 
 Females generally possess smaller, lighter heads.
-
 ---
 
-# Behaviour
+# Behavior
 
 Dantils are peaceful for most of their lives.
 
@@ -53,7 +68,6 @@ The larger head of males acts as natural protection against these impacts.
 Most confrontations end once one individual retreats.
 
 Fatal combat is uncommon.
-
 ---
 
 # Feeding
@@ -63,20 +77,17 @@ Like all Dormals, Dantils lack a conventional mouth.
 Digestive spores are released onto food.
 
 The food is externally digested before nutrients are absorbed through the feeding organ.
-
 ---
 
 # Habitat
 
 Dantils prefer:
-
 - Forest floors
 - Grasslands
 - Underground burrows
 - Moss-covered environments
 
 They avoid extremely dry climates.
-
 ---
 
 # Role During The Infestation
@@ -86,15 +97,11 @@ The Dantil became the first Dormal species studied after scientists discovered i
 Research performed on Dantils ultimately led to the medical discoveries that allowed humanity to survive.
 
 Because of this historical importance, Dantils are protected worldwide by DORG.
-
 ---
 
 # Conservation Status
-
 Protected
-
 Illegal hunting, capture, or biological exploitation is prohibited under DORG regulations.
-
 ---
 
 # Interesting Facts
